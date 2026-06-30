@@ -33,7 +33,7 @@ const LoginPage: React.FC = () => {
           onFinish={onFinish}
           layout="vertical"
           size="large"
-          initialValues={{ email: 'admin@agent.dev', password: 'admin123456' }}
+          initialValues={{ email: '', password: '' }}
         >
           <Form.Item
             name="email"
@@ -45,7 +45,7 @@ const LoginPage: React.FC = () => {
           >
             <Input
               prefix={<UserOutlined />}
-              placeholder="admin@agent.dev"
+              placeholder="your@email.com"
               autoComplete="email"
             />
           </Form.Item>

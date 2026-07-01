@@ -33,7 +33,7 @@ const LoginPage: React.FC = () => {
           onFinish={onFinish}
           layout="vertical"
           size="large"
-          initialValues={{ email: 'admin@agent.dev', password: 'PASSWORD_REMOVED_BY_SECURITY_CLEANUP' }}
+          initialValues={{ email: '', password: '' }}
         >
           <Form.Item
             name="email"

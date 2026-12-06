@@ -45,7 +45,7 @@ const LoginPage: React.FC = () => {
           >
             <Input
               prefix={<UserOutlined />}
-              placeholder="admin@agent.dev"
+              placeholder="name@example.com"
               autoComplete="email"
             />
           </Form.Item>
